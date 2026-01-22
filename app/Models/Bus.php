@@ -9,6 +9,7 @@ class Bus extends Model
     //
     protected $table = 'buses';
     public $timestamps = false;
+    
 
     protected $fillable = ['model_id', 'depot_id', 'plate_number', 'status'];
 
